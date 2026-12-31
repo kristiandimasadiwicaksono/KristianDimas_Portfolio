@@ -10,7 +10,7 @@ const GROUP_ROW =
 const GROUP_LABEL =
   'font-display text-sm font-semibold text-[var(--ink)] md:pt-0.5';
 
-const OPENCODE_LOGO = LOGO_MAP.OpenCode;
+const ANTIGRAVITY_LOGO = LOGO_MAP.Antigravity;
 
 export default function SkillsSection() {
   const { skills, aiWorkflow } = content;
@@ -84,13 +84,13 @@ export default function SkillsSection() {
             <div className="flex items-center gap-4 md:block">
               <div
                 data-reveal
-                className="flex h-16 w-40 shrink-0 items-center justify-center rounded-lg border border-[var(--line)] bg-white p-3"
+                className="flex h-16 w-40 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-[var(--line)] bg-white"
               >
                 <img
-                  src={OPENCODE_LOGO}
-                  alt="OpenCode"
+                  src={ANTIGRAVITY_LOGO}
+                  alt="Antigravity"
                   loading="lazy"
-                  className="h-auto w-full max-w-36 object-contain brightness-0"
+                  className="h-full w-full translate-y-1 scale-150 object-contain"
                 />
               </div>
               <div className="md:mt-4">

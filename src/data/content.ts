@@ -49,7 +49,7 @@ export const content = {
     "Lulusan D3 Teknik Informatika Politeknik Negeri Cilacap dengan minat besar di bidang pengembangan website dan desain UI/UX. " +
     "Saya memiliki pengalaman magang sebagai tim produksi, yang mencakup perancangan, pengembangan, dan pemeliharaan sistem. " +
     "Tugas akhir saya adalah sistem informasi pengelolaan nilai dan rapor siswa berbasis web. " +
-    "Saya terbiasa menggunakan PHP, MySQL, dan Tailwind CSS, merancang antarmuka dengan Figma, serta memanfaatkan AI coding assistant seperti OpenCode untuk mempercepat proses pengembangan, debugging, dan refactoring kode. " +
+    "Saya terbiasa menggunakan PHP, MySQL, dan Tailwind CSS, merancang antarmuka dengan Figma, serta memanfaatkan AI coding assistant seperti Antigravity untuk mempercepat proses pengembangan, debugging, dan refactoring kode. " +
     "Saya memiliki rasa ingin tahu yang tinggi, senang mempelajari hal baru, dan dapat bekerja baik secara mandiri maupun dalam tim.",
   education: {
     degree: "D3 Teknik Informatika",
@@ -144,7 +144,7 @@ export const content = {
   },
   aiWorkflow: {
     lead:
-      'Memanfaatkan OpenCode untuk membantu proses penulisan dan pengembangan kode serta melakukan pengecekan terhadap hasilnya.',
+      'Memanfaatkan Antigravity untuk membantu proses penulisan dan pengembangan kode serta melakukan pengecekan terhadap hasilnya.',
     points: [
       {
         title: 'Perencanaan',
@@ -200,6 +200,16 @@ export const content = {
       stack: [],
       image: "images/projects/SyntaxLab.png",
       imageFit: "contain",
+    },
+    {
+      slug: "batir-sinau",
+      title: "Website Batir Sinau",
+      role: "Website Bimbel & Les Privat",
+      year: "",
+      summary:
+        "Website layanan bimbingan belajar dan les privat SD - SMP tatap muka di Cilacap, menampilkan alur pendaftaran, informasi tentor, testimoni, FAQ, akses masuk akun orang tua, dan konsultasi admin.",
+      stack: [],
+      image: "images/projects/BatirSinau.jpg",
     },
   ] satisfies Project[],
   certificates: [
